@@ -236,7 +236,7 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
 .proj .stackline{font-size:.82rem;color:var(--muted)}
 .proj .pub-links{margin-top:auto;padding-top:.75rem}
 
-/* ROWS: skills, declined offers */
+/* ROWS: skills */
 .rows>*{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.1rem 1.2rem;padding:.55rem 1.15rem;border-top:1px solid var(--rule);align-items:baseline}
 .rows>*:first-child{border-top:0}
 .rows dt{font-size:.86rem;color:var(--gold-warm)}
@@ -267,10 +267,6 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
 .certs p{flex:1;font-size:.88rem;line-height:1.4}
 .certs small{display:block;font-size:.8rem;color:var(--muted)}
 .certs .link{font-size:.82rem}
-
-/* EARLIER */
-.earlier{list-style:none;columns:2;column-gap:2rem;font-size:.88rem;color:var(--text)}
-.earlier li{break-inside:avoid;padding:.2rem 0}
 
 /* CONTACT */
 .contact{display:flex;justify-content:space-between;align-items:center;gap:1.2rem 2rem;padding:1.15rem 1.25rem;flex-wrap:wrap}
@@ -306,7 +302,6 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
   .pub-art{display:none}
   .job{padding:1rem;gap:0 .8rem}
   .job-top{flex-direction:column;gap:0}
-  .earlier{columns:1}
 }
 @media(max-width:480px){.hero-name-row{gap:2.2rem}}
 </style>
@@ -474,9 +469,7 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
       <li><a href="#clubs">Clubs</a></li>
       <li><a href="#achievements">Achievements</a></li>
       <li><a href="#volunteering">Volunteering</a></li>
-      <li><a href="#declined-offers">Declined Offers</a></li>
       <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#prior-accomplishments">Earlier</a></li>
       <li><a href="#contact">Contact</a></li>
   </ul>
 </div>
@@ -549,7 +542,7 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
         <div class="tiles"><img class="tile " src="images/web/iit-kanpur.webp" alt="IIT Kanpur" loading=lazy></div>
         <div>
           <div class="job-top"><h3 class="role">Research Intern</h3><span class="date">Dec 2026 – Present</span></div>
-          <p class="meta">Microwave Circuits Lab @ <a class="link" href="https://www.iitk.ac.in/" target="_blank" rel="noopener">IIT Kanpur</a> &nbsp;|&nbsp; Supervisor: Prof. Nagaditya Poluri</p>
+          <p class="meta">Microwave Circuits Lab @ <a class="link" href="https://www.iitk.ac.in/" target="_blank" rel="noopener">IIT Kanpur</a> &nbsp;|&nbsp; Supervisor: <a class="link" href="https://home.iitk.ac.in/~npoluri/" target="_blank" rel="noopener">Prof. Nagaditya Poluri</a></p>
           <ul class="bullets">
           <li>Developing an <strong>AI/ML-based algorithm for impedance matching networks</strong> built from non-linear transmission lines in RF circuit design.</li>
           <li>Building a database of monotonically increasing line sections, each described by a polynomial width profile.</li>
@@ -767,23 +760,6 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
   </div>
 </section>
 
-<!-- DECLINED OFFERS -->
-<section class="wrap section" id="declined-offers">
-  <header class="rail">
-    <h2 class="s-heading">Offers I had to <em>decline</em></h2>
-    <p class="s-sub">Grateful for each of these. Prior commitments or dates got in the way.</p>
-  </header>
-  <div class="content">
-    <div class="rows wide panel">
-      <div><p class="k"><a href="https://www.iitrpr.ac.in/" target="_blank" rel="noopener">IIT Ropar</a> VLED<small>Selected</small></p><p class="v">Conflicting academic commitments.</p></div>
-      <div><p class="k"><a href="https://cvit.iiit.ac.in/" target="_blank" rel="noopener">CVIT</a> Summer School, <a href="https://www.iiit.ac.in/" target="_blank" rel="noopener">IIITH</a><small>Top selected candidate</small></p><p class="v">Prior research commitments.</p></div>
-      <div><p class="k"><a href="https://www.utk.edu/" target="_blank" rel="noopener">UT Knoxville</a> ML Summer School<small>Offered</small></p><p class="v">Not available during the program dates.</p></div>
-      <div><p class="k"><a href="https://www.nitrkl.ac.in/" target="_blank" rel="noopener">NIT Rourkela</a> Summer Internship<small>Offered</small></p><p class="v">Concurrent internship schedules.</p></div>
-      <div><p class="k"><a href="https://rvu.edu.in/" target="_blank" rel="noopener">RVU</a> Cybersec<small>Selected</small></p><p class="v">Scheduling overlaps.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- CERTIFICATIONS -->
 <section class="wrap section" id="certifications">
   <header class="rail">
@@ -801,26 +777,6 @@ a.panel:hover{border-color:rgba(var(--gold-rgb),.45)}
       <div><p>C++ Programming Course<small>GeeksforGeeks</small></p><a class="link" href="https://drive.google.com/file/d/1mFszu3KHqORth7vXSHCrMZDZTtu3iFU1/view?usp=sharing" target="_blank" rel="noopener">View</a></div>
       <div><p>Data Science &amp; Analytics Basics<small>HP LIFE</small></p><a class="link" href="https://drive.google.com/file/d/12IwNfiUvmM-GqdCH9uKOqUXnHpf-Cji2/view?usp=drive_link" target="_blank" rel="noopener">View</a></div>
     </div>
-  </div>
-</section>
-
-<!-- EARLIER -->
-<section class="wrap section" id="prior-accomplishments">
-  <header class="rail">
-    <h2 class="s-heading">Earlier <em>accomplishments</em></h2>
-    <p class="s-sub">From my school days at VISMA.</p>
-  </header>
-  <div class="content">
-    <ul class="earlier">
-      <li>14x SOF Olympiad Medalist</li>
-      <li>Britannia Conquest I.Q. Olympiad, Gold Medal</li>
-      <li>3x Public Speaking Winner (Extempore)</li>
-      <li>ASSET National Group of Scholars (2 years)</li>
-      <li>Academic Secretary</li>
-      <li>8x Inter-school Participations</li>
-      <li>VISMA UTSAV 2016, 2nd Place</li>
-      <li>Book Club Member</li>
-    </ul>
   </div>
 </section>
 
